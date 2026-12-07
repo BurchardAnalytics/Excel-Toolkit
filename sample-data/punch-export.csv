@@ -1,0 +1,35 @@
+Employee ID,Employee,Date,Time,Punch
+E101,Dana Whitlock,11/16/2026,7:00 AM,In
+E101,Dana Whitlock,11/16/2026,3:30 PM,Out
+E101,Dana Whitlock,11/17/2026,7:02 AM,In
+E101,Dana Whitlock,11/18/2026,6:58 AM,In
+E101,Dana Whitlock,11/18/2026,3:31 PM,Out
+E101,Dana Whitlock,11/19/2026,7:00 AM,In
+E101,Dana Whitlock,11/19/2026,3:30 PM,Out
+E101,Dana Whitlock,11/20/2026,7:01 AM,In
+E101,Dana Whitlock,11/20/2026,3:30 PM,Out
+E102,Marcus Bell,11/16/2026,8:00 AM,In
+E102,Marcus Bell,11/16/2026,4:30 PM,Out
+E102,Marcus Bell,11/17/2026,8:00 AM,In
+E102,Marcus Bell,11/17/2026,4:30 PM,Out
+E102,Marcus Bell,11/18/2026,7:59 AM,In
+E102,Marcus Bell,11/18/2026,4:32 PM,Out
+E102,Marcus Bell,11/19/2026,4:30 PM,Out
+E102,Marcus Bell,11/20/2026,8:00 AM,In
+E102,Marcus Bell,11/20/2026,4:30 PM,Out
+E103,Priya Sandoval,11/16/2026,8:01 AM,In
+E103,Priya Sandoval,11/16/2026,8:02 AM,In
+E103,Priya Sandoval,11/16/2026,4:30 PM,Out
+E103,Priya Sandoval,11/17/2026,8:00 AM,In
+E103,Priya Sandoval,11/17/2026,4:30 PM,Out
+E103,Priya Sandoval,11/19/2026,8:00 AM,In
+E103,Priya Sandoval,11/19/2026,4:30 PM,Out
+E103,Priya Sandoval,11/20/2026,10:00 PM,In
+E103,Priya Sandoval,11/21/2026,6:30 AM,Out
+E104,Theo Grant,11/16/2026,9:00 AM,In
+E104,Theo Grant,11/17/2026,5:00 PM,Out
+E104,Theo Grant,11/18/2026,9:00 AM,In
+E104,Theo Grant,11/18/2026,1:00 PM,Out
+E104,Theo Grant,11/20/2026,9:00 AM,In
+E104,Theo Grant,11/20/2026,1:00 PM,Out
+,,,,
